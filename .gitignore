@@ -1,17 +1,16 @@
-.venv/
+# Python cache
 __pycache__/
-.ipynb_checkpoints/
+*.pyc
 .pytest_cache/
-.DS_Store
+# Virtual environments
+.venv/
+venv/
+# Environment variables and secrets
 .env
-DATA/app.db
-DATA/users.txt
+.env.*
 .streamlit/secrets.toml
-practice/
-# CW2 weeks: the project is in CST1510_CW2, nothing from these folders is uploaded
-Labs*/
-Week 08*/
-Week 09*/
-Week 10*/
-Week 11*/
-Week 12*/
+# Local database
+covid.db
+*.db-journal
+# Editor files
+.vscode/
