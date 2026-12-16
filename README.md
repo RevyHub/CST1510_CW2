@@ -15,6 +15,7 @@ Users can register an account, log in securely and save countries to their perso
 The project demonstrates data processing, object-oriented programming, password hashing, SQLite database operations and data visualisation.
 
 ## 2. Features
+![alt text](Images/Capture.JPG)
 ### COVID-19 Dashboard
 - Display COVID-19 statistics by country.
 - View total recorded cases and deaths.
@@ -28,6 +29,7 @@ The project demonstrates data processing, object-oriented programming, password 
 - Secure password hashing using bcrypt.
 - Prevent unauthenticated access to the dashboard.
 - Log out of the application.
+![alt text](Images/Capture2.JPG)
 ### Favourite Countries
 Registered users can:
 - Add countries to their favourites.
@@ -171,6 +173,7 @@ Stores:
 - Username
 - Password hash
 Original passwords are not stored.
+![alt text](Images/Capture3.JPG)
 ### Favourites Table
 Stores:
 - Favourite ID
